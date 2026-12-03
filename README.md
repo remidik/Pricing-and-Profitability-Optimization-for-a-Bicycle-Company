@@ -9,15 +9,15 @@ This project focuses on analyzing the break-even point and profitability scenari
  
 
 # Methodology
-Baseline Analysis: Calculated revenue, expenses, and net income based on projected sales.
+**Baseline Analysis:** Calculated revenue, expenses, and net income based on projected sales.
 
-Goal Seek: Determined the exact break-even sales volume for the Velocity One bicycle.
+**Goal Seek:** Determined the exact break-even sales volume for the Velocity One bicycle.
 
-One-Variable Data Table: Analyzed how different sales volumes affect net income.
+**One-Variable Data Table:** Analyzed how different sales volumes affect net income.
 
-Two-Variable Data Table: Evaluated the combined impact of changes in selling price and units sold.
+**Two-Variable Data Table:** Evaluated the combined impact of changes in selling price and units sold.
 
-Scenario Manager: Modeled and compared four different business scenarios for Velocity One:
+**Scenario Manager:** Modeled and compared four different business scenarios for Velocity One:
 
 Status Quo
 
@@ -27,22 +27,22 @@ Reduced Operations
 
 Expanded Operations
 
-Solver Optimization: Identified the optimal production mix across multiple bicycle models to maximize profitability within business constraints.
+**Solver Optimization:** Identified the optimal production mix across multiple bicycle models to maximize profitability within business constraints.
 
  
 
 # Key Results
-Selling 3,000 Velocity One bicycles at $1,400 each yields $4.2M revenue and $193,500 net income.
+Selling **3,000 Velocity One bicycles** at **$1,400** each yields** $4.2M **revenue and **$193,500 **net income.
 
-The break-even point is at approximately 2,570 units sold.
+The break-even point is at approximately **2,570 units sold.**
 
-Selling 4,500 units generates a net income of $868,500.
+Selling **4,500 units** generates a net income of **$868,500.**
 
 # Price Sensitivity:
 
-At a price of $1,600, break-even occurs between 1,500–2,000 units.
+At a price of **$1,600**, break-even occurs between **1,500–2,000 units**.
 
-At a price of $1,000, the company does not break even even beyond 5,000 units sold.
+At a price of **$1,000**, the company **does not break even** even beyond **5,000 units sold**.
 
 # Scenario Analysis (Scenario Manager Results):
 
@@ -82,12 +82,12 @@ Adjust production mix based on Solver optimization results to further maximize p
 # Files
 What-if analysis.xlsx — Full break-even and profitability model including:
 
-Income statement
-
-Break-even calculation
-
-One-variable and two-variable data tables
-
-Scenario Manager analysis
-
-Solver optimization results
+> Income statement
+				
+> Break-even calculation
+				
+> One-variable and two-variable data tables
+				
+> Scenario Manager analysis
+				
+> Solver optimization results
