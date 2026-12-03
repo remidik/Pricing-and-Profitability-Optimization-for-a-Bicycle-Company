@@ -38,13 +38,13 @@ The break-even point is at approximately 2,570 units sold.
 
 Selling 4,500 units generates a net income of $868,500.
 
-Price Sensitivity:
+# Price Sensitivity:
 
 At a price of $1,600, break-even occurs between 1,500–2,000 units.
 
 At a price of $1,000, the company does not break even even beyond 5,000 units sold.
 
-Scenario Analysis (Scenario Manager Results):
+# Scenario Analysis (Scenario Manager Results):
 
 Status Quo showed the most favorable balance between revenue and profitability.
 
@@ -56,7 +56,7 @@ Expanded Operations increased revenue but raised costs disproportionately.
 
 Decision: Continue with Status Quo for the next year based on its optimal net income performance.
 
-Solver Optimization Outcome:
+# Solver Optimization Outcome:
 
 Increase profits by 3.51% by producing and selling:
 
@@ -68,8 +68,6 @@ Increase profits by 3.51% by producing and selling:
 
 3,388 Velocity Racer bicycles
 
- 
-
 # Recommendations
 Maintain the $1,400 price point for Velocity One to ensure sustainable profitability.
 
@@ -80,8 +78,6 @@ Adopt the Status Quo strategy for the next business year based on Scenario Manag
 Avoid deep discounting unless backed by strong market demand to maintain healthy margins.
 
 Adjust production mix based on Solver optimization results to further maximize profits across all models.
-
- 
 
 # Files
 What-if analysis.xlsx — Full break-even and profitability model including:
