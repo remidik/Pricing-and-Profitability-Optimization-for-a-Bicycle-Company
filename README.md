@@ -2,13 +2,13 @@
 Built an Excel model to optimize pricing, sales strategy, and profitability for a bicycle manufacturer using break-even and Solver analysis.
 
 
-**About this project**
+# About this project
 Project Overview
 This project focuses on analyzing the break-even point and profitability scenarios for Velocity Bikes, a bicycle manufacturing company. Using advanced Excel tools, I evaluated how changes in sales volume, pricing strategies, and production levels impact net income. The goal was to provide actionable insights to support financial planning and strategic decision-making.
 
  
 
-**Methodology**
+# Methodology
 Baseline Analysis: Calculated revenue, expenses, and net income based on projected sales.
 
 Goal Seek: Determined the exact break-even sales volume for the Velocity One bicycle.
@@ -31,7 +31,7 @@ Solver Optimization: Identified the optimal production mix across multiple bicyc
 
  
 
-**Key Results**
+# Key Results
 Selling 3,000 Velocity One bicycles at $1,400 each yields $4.2M revenue and $193,500 net income.
 
 The break-even point is at approximately 2,570 units sold.
@@ -70,7 +70,7 @@ Increase profits by 3.51% by producing and selling:
 
  
 
-**Recommendations**
+# Recommendations
 Maintain the $1,400 price point for Velocity One to ensure sustainable profitability.
 
 Ensure sales exceed 2,570 units to avoid operating at a loss.
@@ -83,7 +83,7 @@ Adjust production mix based on Solver optimization results to further maximize p
 
  
 
-**Files**
+# Files
 What-if analysis.xlsx — Full break-even and profitability model including:
 
 Income statement
